@@ -112,7 +112,12 @@ Page-4:
 
 
 ## OUTPUT:
-<img width="1211" height="472" alt="WhatsApp Image 2026-12-04 at 2 04 28 PM" src="https://github.com/user-attachments/assets/5329f426-af40-404a-aea2-eae2f56c863b" />
+<img width="390" height="844" alt="01_home 1" src="https://github.com/user-attachments/assets/06e79c61-f380-433b-80e6-fc0f5ff95684" />
+<img width="390" height="844" alt="02_events 1" src="https://github.com/user-attachments/assets/93d39c3b-1663-4c64-878b-6c52858ac0ae" />
+<img width="390" height="844" alt="03_registration 1" src="https://github.com/user-attachments/assets/01ca5fec-2082-4414-a8b5-74c5ad870438" />
+<img width="390" height="844" alt="04_thank_you_contact 1" src="https://github.com/user-attachments/assets/f756b211-9f05-4d89-88e7-c55a10be0b35" />
+
+
 
 
 
